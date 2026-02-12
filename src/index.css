@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+a {
+  @apply text-agri-green;
+}
+
+button:disabled {
+  @apply opacity-60 cursor-not-allowed;
+}
+
